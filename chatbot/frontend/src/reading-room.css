@@ -382,7 +382,7 @@
     display: none;
   }
   .showcase-heading .icon-button {
-    min-height: 32px;
+    min-height: 44px;
   }
   .showcase-heading svg.lucide-chevron-left {
     transform: rotate(90deg);
@@ -435,7 +435,7 @@
   }
   .showcase-credit {
     max-width: 70px;
-    font-size: 9px;
+    font-size: 11px;
   }
   .tree-showcase.is-folded {
     padding: 0 14px;

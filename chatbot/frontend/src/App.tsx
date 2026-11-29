@@ -289,6 +289,16 @@ function App() {
       disposed = true;
     };
   }, [entryNo, lang, boot, session?.authenticated]);
+  // A retried question is stored again; hide the failed attempt it replaced.
+  const retried = (i: number) =>
+    messages[i]?.role === "user" &&
+    messages[i + 1]?.role === "assistant" &&
+    messages[i + 1].status === "error" &&
+    messages[i + 2]?.role === "user" &&
+    messages[i + 2].text === messages[i].text;
+  const visibleMessages = messages.filter(
+    (_, i) => !retried(i) && !retried(i - 1),
+  );
   const lastCompleteAssistant = [...messages]
     .reverse()
     .find((m) => m.role === "assistant" && m.status === "complete")?.id;
@@ -1255,7 +1265,7 @@ function App() {
             </section>
           ) : (
             <div className="messages" aria-live="polite">
-              {messages.map((message) => (
+              {visibleMessages.map((message) => (
                 <article key={message.id} className={`message ${message.role}`}>
                   {message.role === "user" ? (
                     <div className="user-bubble">{message.text}</div>
@@ -1508,11 +1518,7 @@ function App() {
                   aria-label={t("发送问题")}
                   disabled={busy || !draftText.trim()}
                 >
-                  {busy ? (
-                    <LoaderCircle size={18} className="spin" />
-                  ) : (
-                    <ArrowUp size={19} />
-                  )}
+                  <ArrowUp size={19} />
                 </button>
               )}
             </div>
