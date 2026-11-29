@@ -400,7 +400,7 @@ select:focus-visible {
 }
 
 .history-label span {
-  font-size: 9px;
+  font-size: 11px;
   opacity: 0.75;
   font-weight: 400;
 }
@@ -480,12 +480,12 @@ select:focus-visible {
 
 .version {
   margin-left: auto;
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted-sage);
 }
 
 .sidebar-note {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted-sage);
   line-height: 1.8;
   margin: 10px 8px 0;
@@ -564,7 +564,7 @@ select:focus-visible {
 }
 
 .eyebrow {
-  font-size: 9px;
+  font-size: 11px;
   color: var(--muted-sage);
   letter-spacing: 2.5px;
   display: flex;
@@ -609,7 +609,7 @@ select:focus-visible {
 }
 
 .starter-title span {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted-sage);
   font-weight: 400;
 }
@@ -711,7 +711,7 @@ select:focus-visible {
 }
 
 .composer-bottom > span {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted-sage);
   display: flex;
   align-items: center;
@@ -741,7 +741,7 @@ select:focus-visible {
 .composer-note {
   text-align: center;
   color: var(--muted-sage);
-  font-size: 10px;
+  font-size: 11px;
   margin-top: 12px;
   line-height: 1.6;
 }
@@ -801,7 +801,7 @@ select:focus-visible {
 }
 
 .assistant-heading > span:last-child {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted-sage);
   letter-spacing: 0.3px;
   margin-left: 6px;
@@ -890,7 +890,7 @@ select:focus-visible {
   background: rgba(26, 31, 28, 0.85);
   backdrop-filter: blur(4px);
   color: white;
-  font-size: 10px;
+  font-size: 11px;
   line-height: 1.6;
   font-weight: 500;
 }
@@ -933,7 +933,7 @@ select:focus-visible {
   background: rgba(216, 224, 208, 0.4);
   color: var(--forest-depth);
   border: 1px solid var(--pale-moss);
-  font: 10px var(--font-sans);
+  font: 11px var(--font-sans);
   min-width: 20px;
   height: 18px;
   padding: 2px 5px;
@@ -995,7 +995,7 @@ select:focus-visible {
 }
 
 .answer-actions span {
-  font-size: 10px;
+  font-size: 11px;
 }
 
 .list-claim {
@@ -1116,7 +1116,7 @@ select:focus-visible {
 }
 
 .book-illustration small {
-  font-size: 8px;
+  font-size: 11px;
   letter-spacing: 2px;
   margin-top: 10px;
   color: var(--muted-sage);
@@ -1177,7 +1177,7 @@ select:focus-visible {
 
 .evidence-footnote {
   border-top: 1px solid rgba(230, 233, 220, 0.8);
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted-sage);
   padding: 18px 24px;
   flex-shrink: 0;
@@ -1240,7 +1240,7 @@ select:focus-visible {
 }
 
 .source-kicker {
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 0.3px;
   color: var(--muted-sage);
   display: flex;
@@ -1296,7 +1296,7 @@ select:focus-visible {
 
 .source-footer {
   border-top: 1px solid rgba(225, 231, 216, 0.8);
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted-sage);
   line-height: 1.8;
   margin: 26px 0 12px;
@@ -1399,7 +1399,7 @@ select:focus-visible {
 }
 
 .image-credit {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted-sage);
   margin-top: 14px;
   line-height: 1.7;
@@ -1460,7 +1460,7 @@ select:focus-visible {
 }
 
 .modal-heading .eyebrow {
-  font-size: 10px;
+  font-size: 11px;
   margin-bottom: 12px;
   letter-spacing: 2px;
 }
@@ -1547,7 +1547,7 @@ select:focus-visible {
 }
 
 .catalog-card span {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--muted-sage);
   font-weight: 500;
 }
@@ -1884,7 +1884,7 @@ html[lang="en"] .history-label {
     line-height: 1.4;
   }
   .eyebrow {
-    font-size: 8px;
+    font-size: 11px;
     letter-spacing: 2px;
   }
   .intro {
@@ -1898,7 +1898,7 @@ html[lang="en"] .history-label {
     font-size: 12px;
   }
   .starter-title span {
-    font-size: 9px;
+    font-size: 11px;
   }
   .suggestions button {
     font-size: 13px;
@@ -1920,11 +1920,11 @@ html[lang="en"] .history-label {
     font-size: 13px;
   }
   .composer-note {
-    font-size: 9px;
+    font-size: 11px;
     margin-top: 10px;
   }
   .composer-bottom > span {
-    font-size: 9px;
+    font-size: 11px;
   }
   .messages {
     padding: 26px 22px 16px;
@@ -1996,6 +1996,54 @@ html[lang="en"] .history-label {
   .followup-chips button {
     width: 100%;
     justify-content: space-between;
+  }
+}
+
+/* Phone readability and touch targets (WeChat web-view). Later rules win. */
+@media (max-width: 760px) {
+  .topbar-title,
+  .composer-note,
+  .composer-bottom > span,
+  .answer-actions span {
+    font-size: 13px;
+  }
+  .eyebrow,
+  .starter-title span,
+  .suggestion-index,
+  .evidence-footnote,
+  .source-principles span {
+    font-size: 12px;
+  }
+  .search-field input,
+  .composer textarea::placeholder {
+    font-size: 16px;
+  }
+  .icon-button,
+  .send,
+  .answer-actions button,
+  .delete-chat {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-grid;
+    place-items: center;
+  }
+  .send {
+    border-radius: 12px;
+  }
+  .language-toggle button {
+    min-width: 40px;
+    min-height: 40px;
+    padding: 0 12px;
+  }
+  .history-item > button:first-child,
+  .text-button {
+    min-height: 44px;
+  }
+  .citation {
+    font-size: 12px;
+    min-width: 28px;
+    height: 26px;
+    padding: 2px 6px;
   }
 }
 
