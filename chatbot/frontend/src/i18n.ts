@@ -54,11 +54,7 @@ const english: Record<string, string> = {
   打开原文出处: "Open sources",
   "一棵树，": "A tree,",
   "一段吴中往事。": "a story of Wuzhong.",
-  "从山间古寺到寻常巷陌，": "From hillside temples to quiet lanes,",
-  "循着书中记载，听见古树的回声。":
-    "follow the book and hear the echoes of ancient trees.",
   从一个问题开始: "Start with a question",
-  "每个回答，都可回到原文": "Every answer leads back to the book",
   循原文而答: "Grounded in the book",
   点击查看大图: "View full image",
   书内配图: "Book illustration",

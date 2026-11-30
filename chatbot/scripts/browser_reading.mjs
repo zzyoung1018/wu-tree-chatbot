@@ -82,6 +82,9 @@ async function checkReading(width, height, reducedMotion) {
       await expect(composer).toHaveValue('');
       await expect(welcome.locator('h1')).toHaveText(lang === 'en'
         ? /^A tree,\s*a story of Wuzhong\.$/ : /^一棵树，\s*一段吴中往事。$/);
+      await expect(welcome.locator('.eyebrow, .intro')).toHaveCount(0);
+      await expect(welcome.locator('.starter-title')).toHaveText(lang === 'en'
+        ? 'Start with a question' : '从一个问题开始');
       await expect(welcome.locator('.suggestions button')).toHaveCount(3);
       await expect(button(lang === 'en' ? 'Discover a random tree' : '随机探索一棵树')).toBeVisible();
       await expect(paper.locator('.evidence-empty h2')).toHaveText(lang === 'en'

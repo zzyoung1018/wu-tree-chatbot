@@ -240,9 +240,6 @@
   text-decoration: underline;
   text-underline-offset: 4px;
 }
-.welcome .starter-title {
-  margin-top: 30px;
-}
 
 .evidence {
   grid-area: source;

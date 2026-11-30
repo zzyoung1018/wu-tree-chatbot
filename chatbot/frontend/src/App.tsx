@@ -1202,24 +1202,12 @@ function App() {
             </section>
           ) : !messages.length && !busy ? (
             <section className="welcome">
-              <div className="eyebrow">
-                <span />
-                {lang === "en" ? "STORIES ROOTED IN WUZHONG" : "树 碑 立 传"}
-              </div>
               <h1>
                 {t("一棵树，")}
                 <br />
                 {t("一段吴中往事。")}
               </h1>
-              <p className="intro">
-                {t("从山间古寺到寻常巷陌，")}
-                {lang === "en" && " "}
-                <br className="mobile-only" />
-                {t("循着书中记载，听见古树的回声。")}
-              </p>
-              <div className="starter-title">
-                {t("从一个问题开始")} <span>{t("每个回答，都可回到原文")}</span>
-              </div>
+              <div className="starter-title">{t("从一个问题开始")}</div>
               <div className="suggestions">
                 {suggestions.map((q, i) => (
                   <button key={q} onClick={() => void send(q)} disabled={busy}>
