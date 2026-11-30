@@ -693,16 +693,8 @@ select:focus-visible {
 .composer-bottom {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   margin-top: 4px;
-}
-
-.composer-bottom > span {
-  font-size: 10px;
-  color: var(--muted-sage);
-  display: flex;
-  align-items: center;
-  gap: 6px;
 }
 
 .send {
@@ -1887,9 +1879,6 @@ html[lang="en"] .history-label {
   .composer-note {
     font-size: 9px;
     margin-top: 10px;
-  }
-  .composer-bottom > span {
-    font-size: 9px;
   }
   .messages {
     padding: 26px 22px 16px;

@@ -1475,9 +1475,6 @@ function App() {
               }}
             />
             <div className="composer-bottom">
-              <span>
-                <BookOpen size={13} /> {t("《树碑立传》 · 树的故事")}
-              </span>
               {busy ? (
                 <button
                   className="send"

@@ -67,7 +67,6 @@ const english: Record<string, string> = {
   向树语提问: "Ask Shuyu",
   "想了解哪一棵树，或哪一段故事？":
     "Which tree or story would you like to explore?",
-  "《树碑立传》 · 树的故事": "Book of Ancient Trees · Tree stories",
   停止回答: "Stop answer",
   发送问题: "Send question",
   "回答以书中正文为依据。": "Answers draw on the text of the book.",
